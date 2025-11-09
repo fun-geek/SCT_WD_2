@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Stopwatch</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background bubbles -->
+    <div class="bubble" style="left: 10%; animation-delay: 0s;"></div>
+    <div class="bubble" style="left: 20%; animation-delay: 2s;"></div>
+    <div class="bubble" style="left: 35%; animation-delay: 4s;"></div>
+    <div class="bubble" style="left: 50%; animation-delay: 6s;"></div>
+    <div class="bubble" style="left: 65%; animation-delay: 8s;"></div>
+    <div class="bubble" style="left: 80%; animation-delay: 10s;"></div>
+    <div class="bubble" style="left: 90%; animation-delay: 12s;"></div>
+    <div class="bubble" style="left: 25%; animation-delay: 14s;"></div>
+    <div class="bubble" style="left: 75%; animation-delay: 16s;"></div>
+    
+    <div class="container">
+        <h1>Stopwatch</h1>
+        <div class="stopwatch">
+            <div class="time-display">
+                <span id="minutes">00</span>:<span id="seconds">00</span>:<span id="milliseconds">00</span>
+            </div>
+            <div class="controls">
+                <button id="start-btn" class="btn">Start</button>
+                <button id="pause-btn" class="btn">Pause</button>
+                <button id="reset-btn" class="btn">Reset</button>
+                <button id="lap-btn" class="btn">Lap</button>
+            </div>
+        </div>
+        <div class="lap-times">
+            <h2>Lap Times</h2>
+            <ul id="laps"></ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
